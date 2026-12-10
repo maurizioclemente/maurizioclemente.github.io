@@ -1,0 +1,50 @@
+# Teaching at Eindhoven University of Technology, newest first.
+courses:
+  - years: "2024"
+    course: "Optimal Control and Reinforcement Learning"
+    code: "4SC000"
+    ects: 5
+    role: "Guest Lecturer"
+  - years: "2024"
+    course: "Advanced Full-Electric and Hybrid Powertrain Design"
+    code: "4AT030"
+    ects: 5
+    role: "Proctoring, Guest Lecturer"
+  - years: "2022–2023"
+    course: "Engineering Optimization"
+    code: "4DM20"
+    ects: 5
+    role: "Teaching Assistant (exercise sessions, course materials, examination)"
+  - years: "2022"
+    course: "Automotive Systems Engineering Project"
+    code: "4AT100"
+    ects: 10
+    role: "Grading Assistant"
+  - years: "2021"
+    course: "Electric and Hybrid Powertrain Design"
+    code: "4AUB10"
+    ects: 5
+    role: "Proctoring"
+
+# Supervised students by graduation year.
+supervision:
+  - year: 2025
+    bsc: "–"
+    msc: "1"
+    engd: "–"
+    other: "4 (Erasmus)"
+  - year: 2024
+    bsc: "2"
+    msc: "–"
+    engd: "3 (DAF)"
+    other: "–"
+  - year: 2023
+    bsc: "2"
+    msc: "1"
+    engd: "–"
+    other: "3 (4AT100 project)"
+  - year: 2022
+    bsc: "1"
+    msc: "–"
+    engd: "–"
+    other: "–"

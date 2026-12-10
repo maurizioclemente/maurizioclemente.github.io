@@ -19,6 +19,7 @@
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
+  {% include scholar-metrics.html %}
 
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>

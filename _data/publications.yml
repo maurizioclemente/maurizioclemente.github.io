@@ -1,0 +1,198 @@
+# Publication list. Single source for the Publications page, the CV page,
+# the homepage (entries with selected: true) and the Projects page (theme).
+#
+# Fields
+#   type     : journal | conference | abstract | submitted | preparation
+#   authors  : author list; "M. Clemente" is set in bold automatically
+#   title    : sentence case
+#   venue    : journal or conference name (shown in italics)
+#   details  : volume, pages, location, etc. (optional)
+#   year     : publication year (optional for manuscripts)
+#   doi      : DOI without https://doi.org/ (optional)
+#   arxiv    : arXiv identifier (optional)
+#   url      : any other link, e.g. PDF on the conference site (optional)
+#   kind     : short label such as "Short paper" (optional)
+#   award    : award text (optional)
+#   theme    : family | lca | battery | optimization | hydrogen | eccv
+#              (groups the entries on the Projects and Software pages)
+#   selected : true to show on the homepage
+#
+# Order: newest first within each type.
+
+# ---------------------------------------------------------------- Journals
+- type: journal
+  authors: "L. Eriksson, R. Holmbom, M. Johansson, M. Spano, M. Villani, S. Gupta, A. Shiledar, G. Rizzoni, S. Kofler, Z. P. Du, A. Ferrara, C. Hametner, S. Nam, S. Park, K. Ji, K. Han, M. Clemente, P. Garg, J. van Kampen, F. Vehlhaber, M. Vlaswinkel, S. Radrizzani, N. Collins, B. Lulka, S. Kumar, M. Sorrentino, P. Aliberti, G. Bove, and C. Simone"
+  title: "ECCV control benchmark for sustainable transportation: Six example solutions"
+  venue: "Control Engineering Practice"
+  details: "178, 107266"
+  year: 2027
+  doi: "10.1016/j.conengprac.2026.107266"
+  theme: eccv
+
+- type: journal
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Concurrent design optimization of powertrain component modules in a family of electric vehicles"
+  venue: "Applied Energy"
+  details: "379, 124840"
+  year: 2025
+  doi: "10.1016/j.apenergy.2024.124840"
+  theme: family
+  selected: true
+
+- type: journal
+  authors: "M. Clemente, P. Maharjan, M. Salazar, and T. Hofman"
+  title: "Meta-analysis of life-cycle assessments for Li-ion batteries production emissions"
+  venue: "The International Journal of Life Cycle Assessment"
+  details: "30, 2625–2641"
+  year: 2025
+  doi: "10.1007/s11367-025-02541-9"
+  theme: lca
+  selected: true
+
+# ------------------------------------------------- Full conference papers
+- type: conference
+  authors: "M. Clemente, F. El Idrissi, and M. Canova"
+  title: "A numerical-oriented approximation for integrated solid mechanics in solid-state battery modeling"
+  venue: "6th Modeling, Estimation and Control Conference (MECC 2026)"
+  details: "Phoenix, AZ, USA"
+  year: 2026
+  theme: battery
+
+- type: conference
+  authors: "M. Clemente and M. Canova"
+  title: "Quadratic surrogate attractor for particle swarm optimization"
+  venue: "American Control Conference (ACC 2026)"
+  details: "New Orleans, LA, USA"
+  year: 2026
+  arxiv: "2603.17163"
+  theme: optimization
+  selected: true
+
+- type: conference
+  authors: "A. Niccolai, M. Clemente, T. Hofman, and N. Baldanzini"
+  title: "Two-wheel-driven electric superbike powertrain optimization"
+  venue: "11th IFAC Symposium on Advances in Automotive Control (AAC 2025)"
+  details: "IFAC-PapersOnLine, 59, 199–204"
+  year: 2025
+  doi: "10.1016/j.ifacol.2025.07.105"
+  theme: family
+
+- type: conference
+  authors: "M. Clemente, L. van Sundert, M. Salazar, and T. Hofman"
+  title: "A framework to estimate life cycle emissions for vehicle-integrated photovoltaic systems"
+  venue: "IEEE Vehicle Power and Propulsion Conference (VPPC 2024)"
+  year: 2024
+  award: "Best Paper Award"
+  theme: lca
+  selected: true
+
+- type: conference
+  authors: "M. Clemente, O. Borsboom, M. Salazar, and T. Hofman"
+  title: "A geometric electric motor model for optimal vehicle family design"
+  venue: "16th International Symposium on Advanced Vehicle Control (AVEC 2024)"
+  details: "pp. 98–108, Springer Nature Switzerland, ISBN 978-3-031-70392-8"
+  year: 2024
+  theme: family
+
+- type: conference
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Concurrent powertrain design for a family of electric vehicles"
+  venue: "10th IFAC Symposium on Advances in Automotive Control (AAC 2022)"
+  details: "IFAC-PapersOnLine, 55(24), 366–372"
+  year: 2022
+  doi: "10.1016/j.ifacol.2022.10.311"
+  theme: family
+
+# ------------------------------------ Extended abstracts and short papers
+- type: abstract
+  authors: "A. Bollo, F. Marghella, and M. Clemente"
+  title: "On-board photovoltaic hydrogen production in a fuel cell vehicle"
+  venue: "IEEE VTS Shift Green Workshop: Innovations in Vehicle Propulsion Technologies to Address Climate Change"
+  details: "Milan, Italy"
+  year: 2025
+  kind: "Short paper"
+  award: "IEEE VTS Call for Ideas Finalist"
+  theme: hydrogen
+
+- type: abstract
+  authors: "J. P. Bertucci, M. Clemente, M. Salazar, and T. Hofman"
+  title: "Exploring electric vehicle market dynamics with agent-based modelling: The impact of design strategies and consumer characteristics"
+  venue: "Winter Simulation Conference (WSC 2024)"
+  details: "Orlando, FL, USA"
+  year: 2024
+  kind: "Short paper"
+  url: "https://informs-sim.org/wsc24papers/pos115.pdf"
+  theme: family
+
+- type: abstract
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Concurrent design optimization of shared powertrain modules in a family of electric vehicles"
+  venue: "IEEE 20th International Conference on Automation Science and Engineering (CASE 2024)"
+  details: "Bari, Italy"
+  year: 2024
+  kind: "Extended abstract"
+  theme: family
+
+- type: abstract
+  authors: "M. Clemente, P. Maharjan, D. Eck, M. Salazar, and T. Hofman"
+  title: "The effect of learning on Li-ion batteries greenhouse gas emissions"
+  venue: "37th International Electric Vehicle Symposium and Exhibition (EVS37)"
+  details: "Seoul, South Korea"
+  year: 2024
+  theme: lca
+
+- type: abstract
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Life cycle assessment of greenhouse gas emissions in optimally designed vehicle-integrated photovoltaic and battery electric vehicles"
+  venue: "43rd Benelux Meeting on Systems and Control"
+  details: "Blankenberge, Belgium"
+  year: 2024
+  theme: lca
+
+- type: abstract
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Dynamic life-cycle assessment of emissions in the battery supply chain"
+  venue: "42nd Benelux Meeting on Systems and Control"
+  details: "Elspeet, The Netherlands"
+  year: 2023
+  theme: lca
+
+- type: abstract
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Concurrent design of an electric fleet powertrain"
+  venue: "41st Benelux Meeting on Systems and Control"
+  details: "Brussels, Belgium"
+  year: 2022
+  theme: family
+
+- type: abstract
+  authors: "M. Clemente, M. Salazar, and T. Hofman"
+  title: "Concurrent powertrain design for a family of electric vehicles"
+  venue: "35th International Electric Vehicle Symposium and Exhibition (EVS35)"
+  details: "Oslo, Norway"
+  year: 2022
+  theme: family
+
+# ------------------------------------------------- Submitted manuscripts
+- type: submitted
+  authors: "M. Clemente, F. El Idrissi, and M. Canova"
+  title: "A multi-physics simulation framework for battery cell design optimization: Application to solid-state cells"
+  venue: "Journal of Power Sources"
+  theme: battery
+
+- type: submitted
+  authors: "J. P. Bertucci, V. Lakhotia, M. Clemente, and T. Hofman"
+  title: "Agent-based modeling of household vehicle preferences for electric vehicle portfolio design"
+  venue: "Transportation Research Interdisciplinary Perspectives"
+  theme: family
+
+# ------------------------------------------- Manuscripts in preparation
+- type: preparation
+  authors: "K. Kashyap, M. Clemente, F. El Idrissi, S. Soghrati, and M. Canova"
+  title: "A multiscale multiphysics modeling and optimization framework for solid-state batteries: Coupling microstructure-resolved electrochemo-mechanical simulation with surrogate-assisted cell design"
+  theme: battery
+
+- type: preparation
+  authors: "M. Clemente and M. Canova"
+  title: "YAPSO: An open-source particle swarm optimizer with consensus-based attractor for expensive objectives"
+  theme: optimization

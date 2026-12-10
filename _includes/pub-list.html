@@ -1,0 +1,20 @@
+{%- comment -%}
+Lists publications of one type, or of one theme, or the selected ones.
+Usage: include pub-list.html type="journal"   |   theme="battery"   |   selected=true
+{%- endcomment -%}
+{%- if include.type -%}
+  {%- assign pubs = site.data.publications | where: "type", include.type -%}
+{%- elsif include.theme -%}
+  {%- assign pubs = site.data.publications | where: "theme", include.theme -%}
+{%- elsif include.selected -%}
+  {%- assign pubs = site.data.publications | where: "selected", true -%}
+{%- endif -%}
+{%- assign numbered = false -%}
+{%- if include.type == "journal" or include.type == "conference" or include.type == "abstract" -%}
+  {%- assign numbered = true -%}
+{%- endif -%}
+<ol class="pub-list{% if numbered %} pub-list--numbered{% endif %}"{% if numbered %} reversed{% endif %}>
+{%- for p in pubs %}
+  {% include pub-entry.html pub=p %}
+{%- endfor %}
+</ol>

@@ -1,0 +1,11 @@
+{%- assign m = site.scholar_metrics -%}
+{%- if m.citations -%}
+<div class="author__metrics">
+  <a href="{{ site.author.googlescholar }}" title="Google Scholar">
+    <span><strong>{{ m.citations }}</strong> citations</span>
+    <span><strong>{{ m.h_index }}</strong> h-index</span>
+    <span><strong>{{ m.i10_index }}</strong> i10-index</span>
+  </a>
+  <small>Google Scholar, {{ m.updated }}</small>
+</div>
+{%- endif -%}
