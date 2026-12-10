@@ -1,0 +1,324 @@
+/* ==========================================================================
+   SITE CUSTOMIZATION
+   Palette after riccardobertollo.github.io: navy header and footer,
+   off-white background, teal links. Components for the data-driven pages.
+   ========================================================================== */
+
+$navy        : #1a3d63;
+$navy-dark   : #0a1931;
+$paper       : #f6fafd;
+$teal        : #2f7f93;
+
+:root {
+  --global-base-color                 : #{$navy};
+  --global-bg-color                   : #{$paper};
+  --global-text-color                 : #{$navy-dark};
+  --global-text-color-light           : #{mix(#fff, $navy-dark, 45%)};
+  --global-link-color                 : #{$teal};
+  --global-link-color-hover           : #{mix(#000, $teal, 25%)};
+  --global-link-color-visited         : #{$teal};
+  --global-border-color               : #{mix($paper, $navy, 85%)};
+  --global-dark-border-color          : #{mix($paper, $navy, 65%)};
+  --global-thead-color                : #{mix($paper, $navy, 92%)};
+  --global-masthead-bg-color          : #{$navy};
+  --global-masthead-link-color        : #{$paper};
+  --global-masthead-link-color-hover  : #{mix($navy, $paper, 20%)};
+  --global-footer-bg-color            : #{$navy};
+  --global-footer-text-color          : #{mix($navy, $paper, 20%)};
+  --global-accent-soft                : #{mix($paper, $teal, 88%)};
+  --global-award-color                : #9a6a00;
+}
+
+html[data-theme="dark"] {
+  --global-base-color                 : #{$navy};
+  --global-bg-color                   : #101c2c;
+  --global-text-color                 : #dfe7f0;
+  --global-text-color-light           : #9fb0c3;
+  --global-link-color                 : #6cc3d6;
+  --global-link-color-hover           : #9ad8e5;
+  --global-link-color-visited         : #6cc3d6;
+  --global-border-color               : #24364d;
+  --global-dark-border-color          : #3a5170;
+  --global-thead-color                : #17263a;
+  --global-masthead-bg-color          : #0a1424;
+  --global-masthead-link-color        : #dfe7f0;
+  --global-masthead-link-color-hover  : #ffffff;
+  --global-footer-bg-color            : #0a1424;
+  --global-footer-text-color          : #9fb0c3;
+  --global-accent-soft                : #17303b;
+  --global-award-color                : #e0b04a;
+}
+
+/* Masthead ------------------------------------------------------------- */
+
+.masthead,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav > .greedy-nav__toggle {
+  background: var(--global-masthead-bg-color);
+}
+
+.masthead::after { background: transparent; }
+
+.greedy-nav > .greedy-nav__toggle { color: var(--global-masthead-link-color); }
+
+.greedy-nav .visible-links a:before,
+.greedy-nav .visible-links #theme-toggle > button:before {
+  height: 2px;
+  background: var(--global-masthead-link-color);
+}
+
+.masthead__menu-item.selected a,
+.masthead__menu-item.selected a:hover {
+  color: var(--global-masthead-link-color);
+  border-bottom: 2px solid var(--global-masthead-link-color);
+}
+
+.greedy-nav #theme-toggle > button { color: var(--global-masthead-link-color); }
+
+.greedy-nav .hidden-links,
+.greedy-nav .hidden-links .masthead__menu-item {
+  background: var(--global-bg-color);
+}
+.greedy-nav .hidden-links a { color: var(--global-text-color); }
+.greedy-nav .hidden-links .masthead__menu-item.selected a { color: var(--global-text-color); border-bottom: 0; }
+
+/* Footer --------------------------------------------------------------- */
+
+.page__footer {
+  color: var(--global-footer-text-color);
+
+  a { color: var(--global-footer-text-color); text-decoration: underline; }
+  a:hover { color: #fff; }
+}
+
+/* Typography ----------------------------------------------------------- */
+
+.page__content {
+  h2 {
+    margin-top: 2em;
+    padding-bottom: 0.3em;
+    border-bottom: 1px solid var(--global-border-color);
+    color: var(--global-base-color);
+    font-size: $type-size-4;
+  }
+  h3 { font-size: 1.05em; margin-top: 1.5em; }
+}
+html[data-theme="dark"] .page__content h2 { color: var(--global-text-color); }
+
+.page__content a:visited { color: var(--global-link-color); }
+
+/* Sidebar metrics ------------------------------------------------------ */
+
+.author__metrics {
+  margin-top: 0.75em;
+  font-size: $type-size-6;
+
+  a {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0.9em;
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+  strong { color: var(--global-base-color); }
+  small { display: block; margin-top: 0.2em; color: var(--global-text-color-light); }
+
+  @include breakpoint(max-width $large - 1px) { display: none; }
+}
+html[data-theme="dark"] .author__metrics strong { color: var(--global-link-color); }
+
+/* Publications --------------------------------------------------------- */
+
+.pub-list {
+  margin: 0 0 1em;
+  padding-left: 2.2em;
+  font-size: $type-size-6 * 1.25;
+
+  &:not(.pub-list--numbered) { list-style: none; padding-left: 0; }
+}
+
+.pub {
+  margin-bottom: 0.9em;
+  line-height: 1.5;
+
+  &::marker { color: var(--global-text-color-light); font-size: 0.9em; }
+}
+
+.pub__authors strong { color: var(--global-text-color); }
+.pub__title { font-weight: 600; }
+.pub__venue em { font-style: italic; }
+
+.pub__links {
+  display: block;
+  margin-top: 0.25em;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 0.4em 0.2em 0;
+  padding: 0.05em 0.55em;
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: 3px;
+  font-size: 0.78em;
+  line-height: 1.6;
+  color: var(--global-link-color);
+  text-decoration: none;
+
+  &:hover { background: var(--global-accent-soft); text-decoration: none; }
+}
+a.badge:visited { color: var(--global-link-color); }
+
+.badge--kind { color: var(--global-text-color-light); }
+.badge--award {
+  border-color: var(--global-award-color);
+  color: var(--global-award-color);
+}
+
+.page-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.2em;
+  margin: 1em 0 0.5em;
+  padding: 0.7em 1em;
+  border-left: 3px solid var(--global-base-color);
+  background: var(--global-accent-soft);
+  font-size: $type-size-6 * 1.2;
+}
+
+.more-link { font-size: $type-size-6 * 1.2; }
+
+/* Tables --------------------------------------------------------------- */
+
+.news-table,
+.data-table {
+  display: table;
+  width: 100%;
+  font-size: $type-size-6 * 1.25;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 0.45em 0.6em;
+    border-bottom: 1px solid var(--global-border-color);
+    vertical-align: top;
+    text-align: left;
+  }
+  small { color: var(--global-text-color-light); }
+}
+
+.news-table th {
+  width: 6.5em;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--global-base-color);
+  background: transparent;
+}
+html[data-theme="dark"] .news-table th { color: var(--global-link-color); }
+
+.data-table thead th {
+  background: var(--global-thead-color);
+  border-bottom: 2px solid var(--global-dark-border-color);
+}
+.data-table--center td:not(:first-child),
+.data-table--center th:not(:first-child) { text-align: center; }
+
+/* Lists ---------------------------------------------------------------- */
+
+.interest-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
+  gap: 0.2em 1.5em;
+  padding-left: 1.1em;
+  font-size: $type-size-6 * 1.25;
+}
+
+.plain-list {
+  list-style: none;
+  padding-left: 0;
+  font-size: $type-size-6 * 1.25;
+
+  li { margin-bottom: 0.25em; }
+  &--compact { columns: 2 18em; }
+}
+.plain-list__year {
+  display: inline-block;
+  width: 3.5em;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+}
+
+/* CV and projects ------------------------------------------------------ */
+
+.cv-entry {
+  margin-bottom: 1.3em;
+  font-size: $type-size-6 * 1.25;
+
+  p { margin: 0.35em 0 0; font-size: 1em; }
+}
+.cv-entry__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1em;
+}
+.cv-entry__title { font-weight: 600; }
+.cv-entry__dates { color: var(--global-text-color-light); white-space: nowrap; }
+.cv-entry__org { font-style: italic; }
+.cv-entry__topic { color: var(--global-text-color-light); }
+
+.cv-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14em, 1fr));
+  gap: 0 2em;
+
+  h3 { margin-top: 0.5em; }
+}
+
+.project-meta {
+  margin-top: -0.4em;
+  font-size: $type-size-6 * 1.2;
+  color: var(--global-text-color-light);
+}
+
+/* Awards --------------------------------------------------------------- */
+
+.award {
+  display: flex;
+  gap: 1.2em;
+  margin-bottom: 1.2em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  h3 { margin: 0 0 0.3em; font-size: 1em; }
+  p { margin: 0; font-size: $type-size-6 * 1.25; }
+}
+.award__year {
+  flex: 0 0 3.5em;
+  font-weight: 700;
+  color: var(--global-award-color);
+}
+
+/* Layout fixes --------------------------------------------------------- */
+
+/* Footer in normal flow instead of pinned to the viewport */
+.page__footer {
+  position: relative;
+  bottom: auto;
+  margin-top: 4em;
+}
+
+/* Lighter tables: horizontal rules only */
+.news-table,
+.data-table {
+  border: 0;
+  th, td { border-right: 0; }
+}
+
+.pub-list__label {
+  margin-bottom: 0.5em;
+  font-size: $type-size-6;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--global-text-color-light);
+}

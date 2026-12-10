@@ -1,0 +1,18 @@
+# News items for the homepage, newest first. "date" is free text (e.g. "Apr 2025").
+# The homepage shows the first 8 entries.
+- date: "May 2026"
+  text: "Joined the ASME Energy Systems Technical Committee."
+- date: "2026"
+  text: "Paper on a quadratic surrogate attractor for particle swarm optimization at the American Control Conference (ACC 2026). Preprint on [arXiv](https://arxiv.org/abs/2603.17163)."
+- date: "2026"
+  text: "Paper on solid mechanics in solid-state battery modeling at the Modeling, Estimation and Control Conference (MECC 2026)."
+- date: "2026"
+  text: "The ECCV control benchmark paper is published in *Control Engineering Practice*."
+- date: "2025"
+  text: "The Erasmus student team I supervised on on-board photovoltaic hydrogen production was an IEEE VTS Call for Ideas finalist."
+- date: "May 2025"
+  text: "Started as Visiting Scholar at the Center for Automotive Research, The Ohio State University, working on solid-state battery optimization sponsored by Ford."
+- date: "Apr 2025"
+  text: "Defended my PhD thesis, *Footprint-aware Electric Vehicle Family Design*, at Eindhoven University of Technology."
+- date: "2024"
+  text: "Best Paper Award at the IEEE Vehicle Power and Propulsion Conference (VPPC 2024)."

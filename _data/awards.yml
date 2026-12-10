@@ -1,0 +1,12 @@
+# Awards, newest first. "selected: true" shows the award on the homepage.
+- year: 2025
+  title: "IEEE VTS Call for Ideas Finalist, Certificate of Appreciation"
+  description: "For the project on on-board photovoltaic hydrogen production in a fuel cell vehicle, carried out by a team of four Erasmus students under my supervision. The award included a travel grant of $1,000 that enabled the students to present the work."
+  selected: true
+- year: 2024
+  title: "IEEE VPPC Best Paper Award"
+  description: "For the paper *A framework to estimate life cycle emissions for vehicle-integrated photovoltaic systems*, IEEE Vehicle Power and Propulsion Conference (VPPC 2024)."
+  selected: true
+- year: 2023
+  title: "IFAC ECCV Control Benchmark for Sustainable Transport, Diploma"
+  selected: true
