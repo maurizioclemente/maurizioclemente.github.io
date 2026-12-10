@@ -92,7 +92,7 @@ scholar_metrics:
 
 # Downloadable CV: put the PDF in /files/ and give its file name here,
 # e.g. "CV_Maurizio_Clemente.pdf". Leave empty to hide the download button.
-cv_pdf                   :
+cv_pdf                   : "CV_Maurizio_Clemente.pdf"
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
