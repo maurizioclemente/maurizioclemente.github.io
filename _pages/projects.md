@@ -8,7 +8,7 @@ author_profile: true
   <a href="#solid-state-battery-optimization">Solid-state battery optimization</a>
   <a href="#footprint-aware-electric-vehicle-family-design">Footprint-aware EV family design</a>
   <a href="#on-board-photovoltaic-hydrogen-production">Photovoltaic hydrogen production</a>
-  <a href="#heavy-duty-powertrain-design-with-daf-trucks">Heavy-duty powertrains with DAF</a>
+  <a href="#electric-heavy-duty-vehicles-with-daf-trucks">Electric heavy-duty vehicles with DAF</a>
   <a href="#eccv-control-benchmark-for-sustainable-transportation">ECCV control benchmark</a>
   <a href="#cardiovascular-system-response-to-microgravity">Cardiovascular response to microgravity</a>
 </nav>
@@ -47,11 +47,11 @@ I led a team of four Erasmus students on a project investigating on-board photov
 
 {% include pub-list.html theme="hydrogen" %}
 
-## Heavy-duty powertrain design with DAF Trucks
+## Electric heavy-duty vehicles with DAF Trucks
 
 <p class="project-meta">2024 · Eindhoven University of Technology and DAF Trucks</p>
 
-I guided three EngD students in an industrial project with DAF Trucks on the optimal design and cost analysis of heavy-duty battery electric, hybrid electric, and fuel cell electric vehicles.
+I guided three EngD students in an industrial project with DAF Trucks on the economic and environmental feasibility of electric heavy-duty vehicles.
 
 ## ECCV control benchmark for sustainable transportation
 
