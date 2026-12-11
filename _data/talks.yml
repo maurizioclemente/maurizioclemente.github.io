@@ -1,4 +1,9 @@
 # Invited talks and seminars, newest first.
+- year: 2026
+  institution: "IISS Da Vinci - Majorana"
+  country: "Italy"
+  title: "Principles of Propulsion and Water Rocket Design"
+  note: "Outreach lecture"
 - year: 2025
   institution: "Stanford University"
   country: "United States"
@@ -7,6 +12,7 @@
   institution: "NASA Jet Propulsion Laboratory"
   country: "United States"
   title: "Models and Methods for System-of-systems Optimal Design"
+  note: "Section 345 seminar series, Electronics, Power Systems, and Technology"
 - year: 2025
   institution: "Politecnico di Milano"
   country: "Italy"
@@ -15,11 +21,6 @@
   institution: "Università degli Studi Federico II"
   country: "Italy"
   title: "Footprint-aware EV Family Design and Surrogate Modeling"
-- year: 2025
-  institution: "IISS Da Vinci - Majorana"
-  country: "Italy"
-  title: "Principles of Propulsion and Water Rocket Design"
-  note: "Outreach lecture"
 - year: 2024
   institution: "RWTH Aachen University"
   country: "Germany"

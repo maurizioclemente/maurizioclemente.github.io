@@ -176,9 +176,9 @@ a.badge:visited { color: var(--global-link-color); }
 }
 
 .page-toc {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4em 1.2em;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17em, 1fr));
+  gap: 0.35em 1.5em;
   margin: 1em 0 0.5em;
   padding: 0.7em 1em;
   border-left: 3px solid var(--global-base-color);
@@ -322,3 +322,96 @@ html[data-theme="dark"] .news-table th { color: var(--global-link-color); }
   text-transform: uppercase;
   color: var(--global-text-color-light);
 }
+
+/* Project figures ------------------------------------------------------ */
+
+.project-figure {
+  margin: 1em 0 1.2em;
+  text-align: center;
+
+  img {
+    max-width: 100%;
+    max-height: 22em;
+    width: auto;
+    background: #fff;
+    border-radius: 3px;
+  }
+  figcaption {
+    margin-top: 0.4em;
+    font-size: $type-size-6 * 1.1;
+    color: var(--global-text-color-light);
+    text-align: center;
+  }
+}
+
+/* Research interests in the sidebar ------------------------------------ */
+
+.author__interests {
+  margin-top: 1em;
+  font-size: $type-size-6;
+
+  h4 {
+    margin: 0 0 0.3em;
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--global-text-color-light);
+  }
+  ul {
+    margin: 0;
+    padding-left: 1.1em;
+  }
+  li { margin-bottom: 0.15em; line-height: 1.35; }
+
+  @include breakpoint(max-width $large - 1px) {
+    display: none;
+  }
+}
+
+/* On small screens the sidebar list is hidden, so the homepage shows it */
+.interests--mobile {
+  @include breakpoint($large) { display: none; }
+}
+
+/* Photo grid on Presentations ------------------------------------------ */
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15em, 1fr));
+  gap: 1em;
+  margin-bottom: 1.5em;
+
+  figure { margin: 0; }
+  img, video {
+    display: block;
+    width: 100%;
+    height: 12em;
+    object-fit: cover;
+    border-radius: 3px;
+    background: #000;
+  }
+  video { object-fit: contain; }
+  figcaption {
+    margin-top: 0.35em;
+    font-size: $type-size-6 * 1.05;
+    line-height: 1.35;
+    color: var(--global-text-color-light);
+  }
+}
+
+/* Placeholder while a project picture is missing */
+.project-figure--placeholder {
+  padding: 2.5em 1em;
+  border: 2px dashed var(--global-border-color);
+  border-radius: 3px;
+  color: var(--global-text-color-light);
+  font-size: $type-size-6 * 1.2;
+}
+
+.project-figure figcaption,
+.photo-grid figcaption {
+  font-family: inherit;
+  margin-bottom: 0;
+}
+.project-figure--placeholder figcaption { margin-top: 0; text-align: center; }

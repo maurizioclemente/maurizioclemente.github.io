@@ -2,7 +2,7 @@
 # the homepage (entries with selected: true) and the Projects page (theme).
 #
 # Fields
-#   type     : journal | conference | abstract | submitted | preparation
+#   type     : journal | conference | abstract | thesis | submitted | preparation
 #   authors  : author list; "M. Clemente" is set in bold automatically
 #   title    : sentence case
 #   venue    : journal or conference name (shown in italics)
@@ -11,11 +11,13 @@
 #   doi      : DOI without https://doi.org/ (optional)
 #   arxiv    : arXiv identifier (optional)
 #   url      : any other link, e.g. PDF on the conference site (optional)
+#   url_label: label of the url badge (optional, default "PDF")
 #   kind     : short label such as "Short paper" (optional)
 #   award    : award text (optional)
 #   theme    : family | lca | battery | optimization | hydrogen | eccv
 #              (groups the entries on the Projects and Software pages)
 #   selected : true to show on the homepage
+#   presented: true if I gave the talk in person (listed on Presentations)
 #
 # Order: newest first within each type.
 
@@ -67,6 +69,7 @@
   arxiv: "2603.17163"
   theme: optimization
   selected: true
+  presented: true
 
 - type: conference
   authors: "A. Niccolai, M. Clemente, T. Hofman, and N. Baldanzini"
@@ -81,18 +84,23 @@
   authors: "M. Clemente, L. van Sundert, M. Salazar, and T. Hofman"
   title: "A framework to estimate life cycle emissions for vehicle-integrated photovoltaic systems"
   venue: "IEEE Vehicle Power and Propulsion Conference (VPPC 2024)"
+  details: "Washington, DC, USA"
   year: 2024
+  doi: "10.1109/VPPC63154.2024.10755198"
   award: "Best Paper Award"
   theme: lca
   selected: true
+  presented: true
 
 - type: conference
   authors: "M. Clemente, O. Borsboom, M. Salazar, and T. Hofman"
   title: "A geometric electric motor model for optimal vehicle family design"
   venue: "16th International Symposium on Advanced Vehicle Control (AVEC 2024)"
-  details: "pp. 98–108, Springer Nature Switzerland, ISBN 978-3-031-70392-8"
+  details: "Lecture Notes in Mechanical Engineering, pp. 98–108, Springer Nature Switzerland"
   year: 2024
+  doi: "10.1007/978-3-031-70392-8_15"
   theme: family
+  presented: true
 
 - type: conference
   authors: "M. Clemente, M. Salazar, and T. Hofman"
@@ -102,6 +110,18 @@
   year: 2022
   doi: "10.1016/j.ifacol.2022.10.311"
   theme: family
+  presented: true
+
+# ------------------------------------------------------------- PhD thesis
+- type: thesis
+  authors: "M. Clemente"
+  title: "Footprint-aware electric vehicle family design"
+  venue: "PhD thesis, Eindhoven University of Technology"
+  details: "ISBN 978-90-386-6334-0"
+  year: 2025
+  url: "https://research.tue.nl/en/publications/footprint-aware-electric-vehicle-family-design"
+  url_label: "TU/e repository"
+  theme: thesis
 
 # ------------------------------------ Extended abstracts and short papers
 - type: abstract
@@ -132,6 +152,7 @@
   year: 2024
   kind: "Extended abstract"
   theme: family
+  presented: true
 
 - type: abstract
   authors: "M. Clemente, P. Maharjan, D. Eck, M. Salazar, and T. Hofman"
@@ -140,6 +161,7 @@
   details: "Seoul, South Korea"
   year: 2024
   theme: lca
+  presented: true
 
 - type: abstract
   authors: "M. Clemente, M. Salazar, and T. Hofman"
@@ -148,6 +170,7 @@
   details: "Blankenberge, Belgium"
   year: 2024
   theme: lca
+  presented: true
 
 - type: abstract
   authors: "M. Clemente, M. Salazar, and T. Hofman"
@@ -156,6 +179,7 @@
   details: "Elspeet, The Netherlands"
   year: 2023
   theme: lca
+  presented: true
 
 - type: abstract
   authors: "M. Clemente, M. Salazar, and T. Hofman"
@@ -164,6 +188,7 @@
   details: "Brussels, Belgium"
   year: 2022
   theme: family
+  presented: true
 
 - type: abstract
   authors: "M. Clemente, M. Salazar, and T. Hofman"
@@ -172,6 +197,7 @@
   details: "Oslo, Norway"
   year: 2022
   theme: family
+  presented: true
 
 # ------------------------------------------------- Submitted manuscripts
 - type: submitted

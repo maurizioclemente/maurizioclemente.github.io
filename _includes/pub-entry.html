@@ -16,7 +16,7 @@
     {%- if p.award %}<span class="badge badge--award"><i class="fas fa-award" aria-hidden="true"></i> {{ p.award }}</span>{% endif -%}
     {%- if p.doi %}<a class="badge" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
     {%- if p.arxiv %}<a class="badge" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif -%}
-    {%- if p.url %}<a class="badge" href="{{ p.url }}">PDF</a>{% endif -%}
+    {%- if p.url %}<a class="badge" href="{{ p.url }}">{{ p.url_label | default: "PDF" }}</a>{% endif -%}
   </span>
   {%- endif %}
 </li>
