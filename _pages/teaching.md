@@ -42,3 +42,20 @@ Students supervised at Eindhoven University of Technology, by graduation year. T
   {%- endfor %}
   </tbody>
 </table>
+
+### Supervised theses and projects
+
+<table class="data-table">
+  <thead>
+    <tr><th>Year</th><th>Student</th><th>Title</th></tr>
+  </thead>
+  <tbody>
+  {%- for t in site.data.teaching.theses %}
+    <tr>
+      <td>{{ t.year }}</td>
+      <td>{{ t.students }}<br><small>{{ t.level }}</small></td>
+      <td>{{ t.title }}</td>
+    </tr>
+  {%- endfor %}
+  </tbody>
+</table>

@@ -48,3 +48,43 @@ supervision:
     msc: "–"
     engd: "–"
     other: "–"
+
+# Supervised theses and student projects, newest first.
+# level: BSc thesis | MSc thesis | EngD project | Erasmus project
+theses:
+  - year: 2025
+    level: "MSc thesis"
+    students: "V. Lakhotia"
+    title: "Agent-based modeling of electric vehicle market dynamics: Assessing design strategies and consumer interactions"
+  - year: 2025
+    level: "Erasmus project"
+    students: "A. Bollo, M. Calzati, F. Marghella, and L. Tedaldi"
+    title: "On-board photovoltaic hydrogen production in a fuel cell vehicle"
+  - year: 2024
+    level: "BSc thesis"
+    students: "K. Piters"
+    title: "Integration of an agent-based customer choice model in a two-way analysis of the Dutch electric vehicle consumer market"
+  - year: 2024
+    level: "BSc thesis"
+    students: "B. van Lisdonk"
+    title: "Simulation of an electric car manufacturer: Agent-based model comparing concurrent design method and tailored design method applied to the electric vehicle market"
+  - year: 2024
+    level: "EngD project"
+    students: "D. Akyazi, Y. Phyo, and Utkarsh"
+    title: "Economic and environmental feasibility of electric heavy-duty vehicles (with DAF Trucks)"
+  - year: 2023
+    level: "MSc thesis"
+    students: "M. Cheemalapati"
+    title: "Non-convex joint design optimization of electric powertrains"
+  - year: 2023
+    level: "BSc thesis"
+    students: "L. van Sundert"
+    title: "Assessing the greenhouse gas emissions of vehicle-integrated photovoltaics"
+  - year: 2023
+    level: "BSc thesis"
+    students: "T. Poppe"
+    title: "Life cycle assessment of electric motor emissions"
+  - year: 2022
+    level: "BSc thesis"
+    students: "D. Eck"
+    title: "Exploring the effect of learning in the supply chain of batteries on greenhouse gas emissions"
