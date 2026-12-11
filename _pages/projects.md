@@ -18,6 +18,8 @@ author_profile: true
 
 <p class="project-meta">2025–2026 · Center for Automotive Research, The Ohio State University · Sponsored by Ford · Supervisor: Prof. Marcello Canova</p>
 
+<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: solid-state battery optimization</figcaption></figure>
+
 I developed a multi-physics simulation framework that couples electrochemical and thermo-mechanical models of solid-state cells. Reduced-order and physics-informed surrogates, derived from high-fidelity simulations, are integrated into coupled ODE and PDE battery models to optimize the cell geometry. The computational cost of these models also motivated the development of the [YAPSO]({{ "/software/" | relative_url }}) optimizer.
 
 <p class="pub-list__label">Related publications</p>
@@ -62,11 +64,15 @@ I defined this project on on-board photovoltaic hydrogen production in a fuel ce
 
 <p class="project-meta">2024 · Eindhoven University of Technology and DAF Trucks</p>
 
+<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: DAF Trucks project</figcaption></figure>
+
 I guided three EngD students in an industrial project with DAF Trucks on the economic and environmental feasibility of electric heavy-duty vehicles.
 
 ## ECCV control benchmark for sustainable transportation
 
 <p class="project-meta">2023 · IFAC ECCV Control Benchmark for Sustainable Transport, Diploma</p>
+
+<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: ECCV control benchmark</figcaption></figure>
 
 I contributed a solution to the ECCV control benchmark for sustainable transportation. The benchmark and six example solutions are presented in a joint paper in *Control Engineering Practice*.
 
@@ -76,11 +82,15 @@ I contributed a solution to the ECCV control benchmark for sustainable transport
 
 <p class="project-meta">2019–2020 · NASA Jet Propulsion Laboratory, JPL Visiting Student Research Program · MSc thesis, Politecnico di Torino</p>
 
+<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: cardiovascular model</figcaption></figure>
+
 As a JVSRP intern in the Robotics, Modeling and Simulation group (347D) at JPL, I designed a dynamical cardiovascular model with physiological feedback to study the effects of microgravity. This work formed the basis of my MSc thesis, *Cardiovascular System Modeling and Simulation in Microgravity Conditions*.
 
 ## Student teams at Politecnico di Torino
 
 <p class="project-meta">2017–2020 · Politecnico di Torino · Team S55 and CubeSat Team</p>
+
+<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: student teams</figcaption></figure>
 
 **Team S55.** As head of the experimental setup section (2018–2019), I planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads.
 
