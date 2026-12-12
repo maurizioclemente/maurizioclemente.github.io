@@ -139,7 +139,7 @@ Photos from conferences, seminars, outreach, and academic milestones, from the m
 <div class="photo-grid">
   <figure>
     <a href="{{ "/images/talks/space-apps-2018.jpg" | relative_url }}"><img src="{{ "/images/talks/space-apps-2018.jpg" | relative_url }}" alt="Maurizio Clemente holding the second place Galactic Prize check of the NASA Space Apps Challenge 2018." loading="lazy"></a>
-    <figcaption>Second place, Galactic Prize, NASA Space Apps Challenge Italy, 2018.</figcaption>
+    <figcaption>Second place, Galactic Prize, NASA Space Apps Challenge, Turin, 2018.</figcaption>
   </figure>
   <figure>
     <a href="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}"><img src="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}" alt="Members of the CubeSat Team of Politecnico di Torino behind a table with CubeSat structures." loading="lazy"></a>
