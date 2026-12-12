@@ -1,6 +1,10 @@
 {%- comment -%} Renders one publication from _data/publications.yml. Usage: include pub-entry.html pub=p {%- endcomment -%}
 {%- assign p = include.pub -%}
-<li class="pub">
+<li class="pub{% if include.figure and p.image %} pub--figure{% endif %}">
+  {%- if include.figure and p.image %}
+  <div class="pub__thumb"><img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy"></div>
+  <div class="pub__body">
+  {%- endif %}
   <span class="pub__authors">{{ p.authors | replace: "M. Clemente", "<strong>M. Clemente</strong>" }}.</span>
   <span class="pub__title">{{ p.title }}.</span>
   {%- if p.type == "submitted" %}
@@ -10,13 +14,17 @@
   {%- else %}
   <span class="pub__venue"><em>{{ p.venue }}</em>{% if p.details %}, {{ p.details }}{% endif %}{% if p.year %} ({{ p.year }}){% endif %}.</span>
   {%- endif %}
-  {%- if p.kind or p.award or p.doi or p.arxiv or p.url %}
+  {%- if p.kind or p.award or p.doi or p.arxiv or p.url or p.pdf %}
   <span class="pub__links">
     {%- if p.kind %}<span class="badge badge--kind">{{ p.kind }}</span>{% endif -%}
     {%- if p.award %}<span class="badge badge--award"><i class="fas fa-award" aria-hidden="true"></i> {{ p.award }}</span>{% endif -%}
     {%- if p.doi %}<a class="badge" href="https://doi.org/{{ p.doi }}">DOI</a>{% endif -%}
     {%- if p.arxiv %}<a class="badge" href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif -%}
+    {%- if p.pdf %}<a class="badge" href="{{ p.pdf | relative_url }}">PDF</a>{% endif -%}
     {%- if p.url %}<a class="badge" href="{{ p.url }}">{{ p.url_label | default: "PDF" }}</a>{% endif -%}
   </span>
+  {%- endif %}
+  {%- if include.figure and p.image %}
+  </div>
   {%- endif %}
 </li>

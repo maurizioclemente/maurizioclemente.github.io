@@ -13,8 +13,8 @@ Usage: include pub-list.html type="journal"   |   theme="battery"   |   selected
 {%- if include.type == "journal" or include.type == "conference" or include.type == "abstract" -%}
   {%- assign numbered = true -%}
 {%- endif -%}
-<ol class="pub-list{% if numbered %} pub-list--numbered{% endif %}"{% if numbered %} reversed{% endif %}>
+<ol class="pub-list{% if numbered %} pub-list--numbered{% endif %}{% if include.layout == "figure" %} pub-list--figure{% endif %}"{% if numbered %} reversed{% endif %}>
 {%- for p in pubs %}
-  {% include pub-entry.html pub=p %}
+  {% if include.layout == "figure" %}{% include pub-entry.html pub=p figure=true %}{% else %}{% include pub-entry.html pub=p %}{% endif %}
 {%- endfor %}
 </ol>

@@ -13,8 +13,6 @@ I trained as an aerospace engineer at Politecnico di Torino, and my MSc thesis, 
 
 I am currently looking for research positions in academia and industry. My [CV]({{ "/cv/" | relative_url }}) lists my experience, and I am happy to be contacted by [email](mailto:{{ site.author.email }}).
 
-<div class="interests--mobile" markdown="1">
-
 ## Research interests
 
 <ul class="interest-list">
@@ -22,8 +20,6 @@ I am currently looking for research positions in academia and industry. My [CV](
   <li>{{ item }}</li>
 {%- endfor %}
 </ul>
-
-</div>
 
 ## News
 
@@ -40,6 +36,6 @@ I am currently looking for research positions in academia and industry. My [CV](
 
 ## Selected publications
 
-{% include pub-list.html selected=true %}
+{% include pub-list.html selected=true layout="figure" %}
 
 <p class="more-link"><a href="{{ "/publications/" | relative_url }}">All publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>

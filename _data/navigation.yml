@@ -12,5 +12,7 @@ main:
     url: /teaching/
   - title: "Awards"
     url: /awards/
+  - title: "Gallery"
+    url: /gallery/
   - title: "CV"
     url: /cv/
