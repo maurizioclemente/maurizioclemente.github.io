@@ -82,7 +82,10 @@ I contributed a solution to the ECCV control benchmark for sustainable transport
 
 <p class="project-meta">2019–2020 · NASA Jet Propulsion Laboratory, JPL Visiting Student Research Program · MSc thesis, Politecnico di Torino</p>
 
-<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: cardiovascular model</figcaption></figure>
+<figure class="project-figure">
+  <img src="{{ "/images/talks/jpl-internship-2020.jpg" | relative_url }}" alt="Maurizio Clemente in front of the entrance sign of the NASA Jet Propulsion Laboratory.">
+  <figcaption>At the NASA Jet Propulsion Laboratory during the JVSRP internship.</figcaption>
+</figure>
 
 As a JVSRP intern in the Robotics, Modeling and Simulation group (347D) at JPL, I designed a dynamical cardiovascular model with physiological feedback to study the effects of microgravity. This work formed the basis of my MSc thesis, *Cardiovascular System Modeling and Simulation in Microgravity Conditions*.
 
@@ -90,7 +93,10 @@ As a JVSRP intern in the Robotics, Modeling and Simulation group (347D) at JPL, 
 
 <p class="project-meta">2017–2020 · Politecnico di Torino · Team S55 and CubeSat Team</p>
 
-<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: student teams</figcaption></figure>
+<figure class="project-figure">
+  <img src="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}" alt="Members of the CubeSat Team of Politecnico di Torino in white team shirts behind a table with CubeSat structures.">
+  <figcaption>The CubeSat Team of Politecnico di Torino.</figcaption>
+</figure>
 
 **Team S55.** As head of the experimental setup section (2018–2019), I planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads.
 

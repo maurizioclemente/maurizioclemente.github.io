@@ -17,6 +17,8 @@
 #   theme    : family | lca | battery | optimization | hydrogen | eccv
 #              (groups the entries on the Projects and Software pages)
 #   selected : true to show on the homepage
+#   pdf      : path of the author version hosted in files/papers
+#   image    : figure shown next to a selected publication on the homepage
 #   presented: true if I gave the talk in person (listed on Presentations)
 #
 # Order: newest first within each type.
@@ -34,6 +36,8 @@
 - type: journal
   authors: "M. Clemente, M. Salazar, and T. Hofman"
   title: "Concurrent design optimization of powertrain component modules in a family of electric vehicles"
+  pdf: /files/papers/clemente-2025-applied-energy.pdf
+  image: /images/publications/ae-2025.png
   venue: "Applied Energy"
   details: "379, 124840"
   year: 2025
@@ -44,6 +48,8 @@
 - type: journal
   authors: "M. Clemente, P. Maharjan, M. Salazar, and T. Hofman"
   title: "Meta-analysis of life-cycle assessments for Li-ion batteries production emissions"
+  pdf: /files/papers/clemente-2025-ijlca.pdf
+  image: /images/publications/ijlca-2025.png
   venue: "The International Journal of Life Cycle Assessment"
   details: "30, 2625–2641"
   year: 2025
@@ -55,6 +61,7 @@
 - type: conference
   authors: "M. Clemente, F. El Idrissi, and M. Canova"
   title: "A numerical-oriented approximation for integrated solid mechanics in solid-state battery modeling"
+  pdf: /files/papers/clemente-2026-mecc.pdf
   venue: "6th Modeling, Estimation and Control Conference (MECC 2026)"
   details: "Phoenix, AZ, USA"
   year: 2026
@@ -63,6 +70,8 @@
 - type: conference
   authors: "M. Clemente and M. Canova"
   title: "Quadratic surrogate attractor for particle swarm optimization"
+  pdf: /files/papers/clemente-2026-acc.pdf
+  image: /images/publications/acc-2026.png
   venue: "American Control Conference (ACC 2026)"
   details: "New Orleans, LA, USA"
   year: 2026
@@ -74,6 +83,7 @@
 - type: conference
   authors: "A. Niccolai, M. Clemente, T. Hofman, and N. Baldanzini"
   title: "Two-wheel-driven electric superbike powertrain optimization"
+  pdf: /files/papers/niccolai-2025-aac.pdf
   venue: "11th IFAC Symposium on Advances in Automotive Control (AAC 2025)"
   details: "IFAC-PapersOnLine, 59, 199–204"
   year: 2025
@@ -83,6 +93,8 @@
 - type: conference
   authors: "M. Clemente, L. van Sundert, M. Salazar, and T. Hofman"
   title: "A framework to estimate life cycle emissions for vehicle-integrated photovoltaic systems"
+  pdf: /files/papers/clemente-2024-vppc.pdf
+  image: /images/publications/vppc-2024.png
   venue: "IEEE Vehicle Power and Propulsion Conference (VPPC 2024)"
   details: "Washington, DC, USA"
   year: 2024
@@ -95,6 +107,7 @@
 - type: conference
   authors: "M. Clemente, O. Borsboom, M. Salazar, and T. Hofman"
   title: "A geometric electric motor model for optimal vehicle family design"
+  pdf: /files/papers/clemente-2024-avec.pdf
   venue: "16th International Symposium on Advanced Vehicle Control (AVEC 2024)"
   details: "Lecture Notes in Mechanical Engineering, pp. 98–108, Springer Nature Switzerland"
   year: 2024
@@ -105,6 +118,7 @@
 - type: conference
   authors: "M. Clemente, M. Salazar, and T. Hofman"
   title: "Concurrent powertrain design for a family of electric vehicles"
+  pdf: /files/papers/clemente-2022-aac.pdf
   venue: "10th IFAC Symposium on Advances in Automotive Control (AAC 2022)"
   details: "IFAC-PapersOnLine, 55(24), 366–372"
   year: 2022
@@ -124,6 +138,16 @@
   theme: thesis
 
 # ------------------------------------ Extended abstracts and short papers
+- type: abstract
+  authors: "M. Clemente, F. El Idrissi, B. Robert, and M. Canova"
+  title: "Geometrical parameters optimization framework for solid state battery design"
+  venue: "SAE WCX World Congress Experience (WCX 2026)"
+  details: "Detroit, MI, USA"
+  year: 2026
+  kind: "Short paper"
+  theme: battery
+  presented: true
+
 - type: abstract
   authors: "A. Bollo, F. Marghella, and M. Clemente"
   title: "On-board photovoltaic hydrogen production in a fuel cell vehicle"

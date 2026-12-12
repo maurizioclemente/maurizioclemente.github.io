@@ -24,11 +24,22 @@ Courses at Eindhoven University of Technology.
   </tbody>
 </table>
 
+### Course material
+
+{% for m in site.data.teaching.materials %}
+<div class="material">
+  <p><strong>{{ m.title }}</strong> <small>({{ m.course }}, {{ m.year }})</small><br>
+  <small>{{ m.authors | replace: "M. Clemente", "<strong>M. Clemente</strong>" }}</small></p>
+  <p>{{ m.text }}</p>
+  <p class="pub__links"><a class="badge" href="{{ m.file | relative_url }}">PDF</a></p>
+</div>
+{% endfor %}
+
 Guest lectures and seminars at other institutions are listed under [Presentations]({{ "/presentations/" | relative_url }}).
 
 ## Supervision
 
-Students supervised at Eindhoven University of Technology, by graduation year. The EngD students carried out an industrial project with DAF Trucks; the Erasmus team project is described under [Projects]({{ "/projects/#on-board-photovoltaic-hydrogen-production" | relative_url }}).
+Students supervised at Eindhoven University of Technology, by graduation year. The EngD students carried out an industrial project with DAF Trucks, and the MSc students of the Automotive Systems Engineering Project (4AT100) wrote individual papers within a project on autonomous trucks in distribution centers; the Erasmus team project is described under [Projects]({{ "/projects/#on-board-photovoltaic-hydrogen-production" | relative_url }}).
 
 <table class="data-table data-table--center">
   <thead>
