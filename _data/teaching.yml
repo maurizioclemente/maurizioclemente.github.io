@@ -42,15 +42,15 @@ supervision:
     bsc: "2"
     msc: "1"
     engd: "–"
-    other: "3 (4AT100 project)"
+    other: "–"
   - year: 2022
     bsc: "1"
     msc: "–"
     engd: "–"
-    other: "–"
+    other: "3 (4AT100 project)"
 
 # Supervised theses and student projects, newest first.
-# level: BSc thesis | MSc thesis | EngD project | Erasmus project
+# level: BSc thesis | MSc thesis | EngD project | Erasmus project | MSc project (4AT100)
 theses:
   - year: 2025
     level: "MSc thesis"
@@ -88,3 +88,24 @@ theses:
     level: "BSc thesis"
     students: "D. Eck"
     title: "Exploring the effect of learning in the supply chain of batteries on greenhouse gas emissions"
+  - year: 2022
+    level: "MSc project (4AT100)"
+    students: "A. Krishnaswamy"
+    title: "Energy optimal design and control of an autonomous truck"
+  - year: 2022
+    level: "MSc project (4AT100)"
+    students: "S. Subramanian"
+    title: "Distribution center docking operations optimization via cross-docking for trucks"
+  - year: 2022
+    level: "MSc project (4AT100)"
+    students: "C. S. S. M. Shashank"
+    title: "A case study on factors influencing the regenerative braking efficiency of electric trucks"
+
+# Course material I developed, with the file in files/teaching/.
+materials:
+  - year: 2023
+    course: "Engineering Optimization (4DM20)"
+    title: "Computer Assignment 2: YALMIP"
+    authors: "M. Salazar, D. Krishnamoorthy, L. F. P. Etman, F. Paparella, and M. Clemente"
+    file: /files/teaching/4DM20-yalmip-assignment.pdf
+    text: "A guided self-study assignment on formulating optimization problems with the YALMIP parser in MATLAB and on choosing a numerical solver for each problem class (MOSEK, Gurobi, ECOS, and the MATLAB built-in solvers). Six exercises range from linear and semidefinite programming to a minimum-lap-time problem for an electric race car and the selection of the transmission ratio of an electric vehicle by convex optimization."

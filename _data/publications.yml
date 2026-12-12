@@ -139,6 +139,16 @@
 
 # ------------------------------------ Extended abstracts and short papers
 - type: abstract
+  authors: "M. Clemente, F. El Idrissi, B. Robert, and M. Canova"
+  title: "Geometrical parameters optimization framework for solid state battery design"
+  venue: "SAE WCX World Congress Experience (WCX 2026)"
+  details: "Detroit, MI, USA"
+  year: 2026
+  kind: "Short paper"
+  theme: battery
+  presented: true
+
+- type: abstract
   authors: "A. Bollo, F. Marghella, and M. Clemente"
   title: "On-board photovoltaic hydrogen production in a fuel cell vehicle"
   venue: "IEEE VTS Shift Green Workshop: Innovations in Vehicle Propulsion Technologies to Address Climate Change"
