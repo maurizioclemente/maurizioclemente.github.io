@@ -71,7 +71,7 @@ theses:
   - year: 2024
     level: "EngD project"
     students: "D. Akyazi, Y. Phyo, and U. Utkarsh"
-    title: "Economic and environmental feasibility of electric heavy-duty vehicles (with DAF Trucks)"
+    title: "Hybrid truck usage optimization (with DAF Trucks)"
   - year: 2023
     level: "MSc thesis"
     students: "M. Cheemalapati"
@@ -106,6 +106,6 @@ materials:
   - year: 2023
     course: "Engineering Optimization (4DM20)"
     title: "Computer Assignment 2: YALMIP"
-    authors: "M. Salazar, D. Krishnamoorthy, L. F. P. Etman, F. Paparella, and M. Clemente"
+    authors: "M. Clemente"
     file: /files/teaching/4DM20-yalmip-assignment.pdf
     text: "A guided self-study assignment on formulating optimization problems with the YALMIP parser in MATLAB and on choosing a numerical solver for each problem class (MOSEK, Gurobi, ECOS, and the MATLAB built-in solvers). Six exercises range from linear and semidefinite programming to a minimum-lap-time problem for an electric race car and the selection of the transmission ratio of an electric vehicle by convex optimization."

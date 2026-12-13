@@ -56,13 +56,13 @@ education:
 
 expertise:
   - "Integrated design of engineering systems"
-  - "Computational design and system-level optimization"
   - "Convex and nonlinear optimization"
   - "Physics-based and multi-physics modeling"
   - "Surrogate and reduced-order modeling"
   - "Electric vehicle and powertrain systems"
   - "Battery modeling and optimization"
   - "Life-cycle and sustainability modeling"
+  - "Computational design and system-level optimization"
 
 tools:
   - "Python, MATLAB, C"

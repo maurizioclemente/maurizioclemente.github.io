@@ -447,3 +447,10 @@ html[data-theme="dark"] .news-table th { color: var(--global-link-color); }
   flex-wrap: wrap;
   gap: 0.35em 1.5em;
 }
+
+/* Navigation bar across the full window width */
+.masthead__inner-wrap {
+  max-width: none !important;
+  padding-left: 2em;
+  padding-right: 2em;
+}

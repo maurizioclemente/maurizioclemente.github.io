@@ -9,6 +9,7 @@
   selected: true
 - year: 2023
   title: "IFAC ECCV Control Benchmark for Sustainable Transport, Diploma"
+  description: "Awarded to our team (M. Clemente, P. Garg, J. van Kampen, F. Vehlhaber, and M. Vlaswinkel) for its solution to the ECCV control benchmark, a competition on the control of a fuel cell electric truck held at the 2023 IFAC World Congress. Our controller combines a convex optimization of speed and power split over the whole mission with a short-horizon model predictive controller that tracks this reference."
   selected: true
 - year: 2020
   title: "Smart Graduation Day, Municipality of Mola di Bari"

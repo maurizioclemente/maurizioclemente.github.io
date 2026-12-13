@@ -98,6 +98,14 @@ Photos from conferences, seminars, outreach, and academic milestones, from the m
     <a href="{{ "/images/talks/benelux-2023.jpg" | relative_url }}"><img src="{{ "/images/talks/benelux-2023.jpg" | relative_url }}" alt="Maurizio Clemente presenting a battery production flow chart." loading="lazy"></a>
     <figcaption>Presenting dynamic life-cycle assessment of battery emissions at the 42nd Benelux Meeting on Systems and Control, Elspeet, 2023.</figcaption>
   </figure>
+  <figure>
+    <a href="{{ "/images/talks/neon-vakbeurs-energie.jpg" | relative_url }}"><img src="{{ "/images/talks/neon-vakbeurs-energie.jpg" | relative_url }}" alt="Maurizio Clemente and NEON colleagues presenting on a stage at Vakbeurs Energie." loading="lazy"></a>
+    <figcaption>Pitch on product family design with the NEON consortium at Vakbeurs Energie, Brabanthallen, 's-Hertogenbosch.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ "/images/talks/neon-ecomobiel.jpg" | relative_url }}"><img src="{{ "/images/talks/neon-ecomobiel.jpg" | relative_url }}" alt="Maurizio Clemente playing guitar on stage with NEON researchers." loading="lazy"></a>
+    <figcaption>Alternative stage at the NEON event at Ecomobiel, 's-Hertogenbosch.</figcaption>
+  </figure>
 </div>
 
 <h2 id="2022">2022</h2>
@@ -110,14 +118,6 @@ Photos from conferences, seminars, outreach, and academic milestones, from the m
   <figure>
     <a href="{{ "/images/talks/benelux-2022.jpg" | relative_url }}"><img src="{{ "/images/talks/benelux-2022.jpg" | relative_url }}" alt="Maurizio Clemente presenting the conclusions of his talk in a lecture hall." loading="lazy"></a>
     <figcaption>Presenting concurrent design of an electric fleet powertrain at the 41st Benelux Meeting on Systems and Control, Brussels, 2022.</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ "/images/talks/neon-vakbeurs-energie.jpg" | relative_url }}"><img src="{{ "/images/talks/neon-vakbeurs-energie.jpg" | relative_url }}" alt="Maurizio Clemente and NEON colleagues presenting on a stage at Vakbeurs Energie." loading="lazy"></a>
-    <figcaption>Pitch on product family design with the NEON consortium at Vakbeurs Energie, Brabanthallen, 's-Hertogenbosch.</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ "/images/talks/neon-ecomobiel.jpg" | relative_url }}"><img src="{{ "/images/talks/neon-ecomobiel.jpg" | relative_url }}" alt="Maurizio Clemente playing guitar on stage with NEON researchers." loading="lazy"></a>
-    <figcaption>Alternative stage at the NEON event at Ecomobiel, 's-Hertogenbosch.</figcaption>
   </figure>
 </div>
 
@@ -138,8 +138,8 @@ Photos from conferences, seminars, outreach, and academic milestones, from the m
 
 <div class="photo-grid">
   <figure>
-    <a href="{{ "/images/talks/space-apps-2018.jpg" | relative_url }}"><img src="{{ "/images/talks/space-apps-2018.jpg" | relative_url }}" alt="Maurizio Clemente holding the second place Galactic Prize check of the NASA Space Apps Challenge 2018." loading="lazy"></a>
-    <figcaption>Second place, Galactic Prize, NASA Space Apps Challenge, Turin, 2018.</figcaption>
+    <a href="{{ "/images/talks/space-apps-2018-team.jpg" | relative_url }}"><img src="{{ "/images/talks/space-apps-2018-team.jpg" | relative_url }}" alt="The team of the NASA Space Apps Challenge 2018 in Turin holding the second place Galactic Prize check." loading="lazy"></a>
+    <figcaption>Our team, second place and Galactic Prize at the NASA Space Apps Challenge, Turin, 2018.</figcaption>
   </figure>
   <figure>
     <a href="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}"><img src="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}" alt="Members of the CubeSat Team of Politecnico di Torino behind a table with CubeSat structures." loading="lazy"></a>

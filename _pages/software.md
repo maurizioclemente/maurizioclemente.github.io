@@ -12,7 +12,7 @@ author_profile: true
 
 YAPSO is an open-source Python implementation of particle swarm optimization for problems in which every evaluation of the objective function is expensive. I developed it at the Center for Automotive Research of The Ohio State University to optimize the design of solid-state battery cells, where a single evaluation requires a multi-physics simulation.
 
-Standard particle swarm optimization pulls the swarm towards the best point sampled so far and discards the information carried by all other evaluations. YAPSO fits an *n*-dimensional quadratic surrogate through the best-performing sampled points and uses the minimum of this surrogate as the attractor of the swarm. Fitting the surrogate requires the solution of a linear system, and its minimum is computed analytically, so the attractor needs no additional evaluations of the objective function. In the first iterations, the surrogate approximates the global landscape of the objective; as the swarm converges, it approximates the local behavior near the optimum.
+Standard particle swarm optimization pulls the swarm towards the best point sampled so far and discards the information carried by all other evaluations. YAPSO fits an *n*-dimensional quadratic surrogate through the best-performing sampled points and uses its minimizer as the attractor of the swarm. In the first iterations, the surrogate approximates the global landscape of the objective function; as the swarm converges, it captures the local behavior near the optimum.
 
 <figure class="project-figure project-figure--fit">
   <img src="{{ "/images/projects/yapso-attractor.png" | relative_url }}" alt="Velocity update of a particle, pulled towards its own best point and towards the minimizer of a quadratic surrogate.">
