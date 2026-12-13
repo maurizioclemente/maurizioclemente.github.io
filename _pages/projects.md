@@ -98,16 +98,10 @@ As a JVSRP intern in the Robotics, Modeling and Simulation group (347D) at JPL, 
 
 <p class="project-meta">2017 to 2020 · Politecnico di Torino · Head of the experimental setup section (2018 to 2019)</p>
 
-<div class="photo-grid">
-  <figure>
-    <a href="{{ "/images/projects/s55-team.jpg" | relative_url }}"><img src="{{ "/images/projects/s55-team.jpg" | relative_url }}" alt="Members of Team S55 at an exhibition stand with models of the S.55 seaplane." loading="lazy"></a>
-    <figcaption>Team S55 at an exhibition stand.</figcaption>
-  </figure>
-  <figure>
-    <a href="{{ "/images/projects/s55-hull-model.jpg" | relative_url }}"><img src="{{ "/images/projects/s55-hull-model.jpg" | relative_url }}" alt="Printed model of the twin hulls and wing of the S.55 seaplane." loading="lazy"></a>
-    <figcaption>Printed model of the S.55 hulls and wing.</figcaption>
-  </figure>
-</div>
+<figure class="project-figure">
+  <img src="{{ "/images/projects/s55-team.jpg" | relative_url }}" alt="Members of Team S55 at an exhibition stand with models of the S.55 seaplane.">
+  <figcaption>Team S55 at an exhibition stand.</figcaption>
+</figure>
 
 As head of the experimental setup section, I planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads.
 
