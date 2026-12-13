@@ -7,7 +7,7 @@ author_profile: true
 {% assign n_j = site.data.publications | where: "type", "journal" | size %}
 {% assign n_c = site.data.publications | where: "type", "conference" | size %}
 {% assign n_a = site.data.publications | where: "type", "abstract" | size %}
-The list below is grouped by publication type and ordered from newest to oldest. Manuscripts under review and in preparation follow the journal articles. An up-to-date citation record is available on [Google Scholar]({{ site.author.googlescholar }}) and [ORCID]({{ site.author.orcid }}).
+<p class="project-meta"><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="{{ site.author.orcid }}">ORCID</a></p>
 
 <nav class="page-toc" aria-label="Sections">
   <a href="#journal-articles">Journal articles ({{ n_j }})</a>

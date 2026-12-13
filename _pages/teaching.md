@@ -39,7 +39,7 @@ Guest lectures and seminars at other institutions are listed under [Presentation
 
 ## Supervision
 
-Students supervised at Eindhoven University of Technology, by graduation year. The EngD students carried out an industrial project with DAF Trucks, and the MSc students of the Automotive Systems Engineering Project (4AT100) wrote individual papers within a project on autonomous trucks in distribution centers; the Erasmus team project is described under [Projects]({{ "/projects/#on-board-photovoltaic-hydrogen-production" | relative_url }}).
+Students supervised at Eindhoven University of Technology, by graduation year.
 
 <table class="data-table data-table--center">
   <thead>
@@ -53,8 +53,6 @@ Students supervised at Eindhoven University of Technology, by graduation year. T
   {%- endfor %}
   </tbody>
 </table>
-
-### Supervised theses and projects
 
 <table class="data-table">
   <thead>

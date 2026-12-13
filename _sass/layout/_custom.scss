@@ -454,3 +454,7 @@ html[data-theme="dark"] .news-table th { color: var(--global-link-color); }
   padding-left: 2em;
   padding-right: 2em;
 }
+
+/* Center project figures (the theme lays figures out as flex rows) */
+.project-figure:not(.project-figure--fit) { display: block; }
+.project-figure img { display: block; margin-left: auto; margin-right: auto; }

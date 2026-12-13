@@ -145,6 +145,7 @@
 - type: thesis
   authors: "M. Clemente"
   title: "Cardiovascular system modeling and simulation in microgravity conditions"
+  pdf: /files/theses/clemente-2020-msc-thesis.pdf
   venue: "MSc thesis, Politecnico di Torino"
   details: "carried out at the NASA Jet Propulsion Laboratory"
   year: 2020
@@ -152,6 +153,7 @@
 - type: thesis
   authors: "M. Clemente"
   title: "Design of a multipurpose minisatellite"
+  pdf: /files/theses/clemente-2017-bsc-thesis.pdf
   venue: "BSc thesis, Politecnico di Torino"
   year: 2017
 
