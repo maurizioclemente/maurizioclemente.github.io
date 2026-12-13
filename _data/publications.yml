@@ -20,6 +20,7 @@
 #   pdf      : path of the author version hosted in files/papers
 #   image    : figure shown next to a selected publication on the homepage
 #   presented: true if I gave the talk in person (listed on Presentations)
+#   location : conference city, shown on Presentations (optional)
 #
 # Order: newest first within each type.
 
@@ -70,6 +71,7 @@
 - type: conference
   authors: "M. Clemente and M. Canova"
   title: "Quadratic surrogate attractor for particle swarm optimization"
+  location: "New Orleans, LA, USA"
   pdf: /files/papers/clemente-2026-acc.pdf
   image: /images/publications/acc-2026.png
   venue: "American Control Conference (ACC 2026)"
@@ -93,6 +95,7 @@
 - type: conference
   authors: "M. Clemente, L. van Sundert, M. Salazar, and T. Hofman"
   title: "A framework to estimate life cycle emissions for vehicle-integrated photovoltaic systems"
+  location: "Washington, DC, USA"
   pdf: /files/papers/clemente-2024-vppc.pdf
   image: /images/publications/vppc-2024.png
   venue: "IEEE Vehicle Power and Propulsion Conference (VPPC 2024)"
@@ -107,6 +110,7 @@
 - type: conference
   authors: "M. Clemente, O. Borsboom, M. Salazar, and T. Hofman"
   title: "A geometric electric motor model for optimal vehicle family design"
+  location: "Milan, Italy"
   pdf: /files/papers/clemente-2024-avec.pdf
   venue: "16th International Symposium on Advanced Vehicle Control (AVEC 2024)"
   details: "Lecture Notes in Mechanical Engineering, pp. 98–108, Springer Nature Switzerland"
@@ -120,6 +124,7 @@
   title: "Concurrent powertrain design for a family of electric vehicles"
   pdf: /files/papers/clemente-2022-aac.pdf
   venue: "10th IFAC Symposium on Advances in Automotive Control (AAC 2022)"
+  location: "Columbus, OH, USA"
   details: "IFAC-PapersOnLine, 55(24), 366–372"
   year: 2022
   doi: "10.1016/j.ifacol.2022.10.311"
@@ -136,6 +141,19 @@
   url: "https://research.tue.nl/en/publications/footprint-aware-electric-vehicle-family-design"
   url_label: "TU/e repository"
   theme: thesis
+
+- type: thesis
+  authors: "M. Clemente"
+  title: "Cardiovascular system modeling and simulation in microgravity conditions"
+  venue: "MSc thesis, Politecnico di Torino"
+  details: "carried out at the NASA Jet Propulsion Laboratory"
+  year: 2020
+
+- type: thesis
+  authors: "M. Clemente"
+  title: "Design of a multipurpose minisatellite"
+  venue: "BSc thesis, Politecnico di Torino"
+  year: 2017
 
 # ------------------------------------ Extended abstracts and short papers
 - type: abstract

@@ -8,17 +8,21 @@ author_profile: true
   <a href="#solid-state-battery-optimization">Solid-state battery optimization</a>
   <a href="#footprint-aware-electric-vehicle-family-design">Footprint-aware EV family design</a>
   <a href="#on-board-photovoltaic-hydrogen-production">Photovoltaic hydrogen production</a>
-  <a href="#electric-heavy-duty-vehicles-with-daf-trucks">Electric heavy-duty vehicles with DAF</a>
+  <a href="#hybrid-trucks-with-daf-trucks">Hybrid trucks with DAF Trucks</a>
   <a href="#eccv-control-benchmark-for-sustainable-transportation">ECCV control benchmark</a>
   <a href="#cardiovascular-system-response-to-microgravity">Cardiovascular response to microgravity</a>
-  <a href="#student-teams-at-politecnico-di-torino">Student teams at Politecnico di Torino</a>
+  <a href="#team-s55">Team S55</a>
+  <a href="#cubesat-team">CubeSat Team</a>
 </nav>
 
 ## Solid-state battery optimization
 
-<p class="project-meta">2025–2026 · Center for Automotive Research, The Ohio State University · Sponsored by Ford · Supervisor: Prof. Marcello Canova</p>
+<p class="project-meta">2025 to 2026 · Center for Automotive Research, The Ohio State University · Sponsored by Ford · Supervisor: Prof. Marcello Canova</p>
 
-<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: solid-state battery optimization</figcaption></figure>
+<figure class="project-figure">
+  <img src="{{ "/images/projects/ssb-multiscale-framework.png" | relative_url }}" alt="Diagram of the multiscale framework from material properties through microscale simulations and homogenization to a macroscale DFN model.">
+  <figcaption>Multiscale framework for solid-state cells: microscale transport, solid mechanics, and thermal simulations provide homogenized properties and morphology surrogates to a macroscale Doyle-Fuller-Newman (DFN) model that predicts voltage, current, stress, and temperature.</figcaption>
+</figure>
 
 I developed a multi-physics simulation framework that couples electrochemical and thermo-mechanical models of solid-state cells. Reduced-order and physics-informed surrogates, derived from high-fidelity simulations, are integrated into coupled ODE and PDE battery models to optimize the cell geometry. The computational cost of these models also motivated the development of the [YAPSO]({{ "/software/" | relative_url }}) optimizer.
 
@@ -28,23 +32,18 @@ I developed a multi-physics simulation framework that couples electrochemical an
 
 ## Footprint-aware electric vehicle family design
 
-<p class="project-meta">2021–2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar</p>
+<p class="project-meta">2021 to 2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar</p>
 
 <figure class="project-figure">
-  <img src="{{ "/images/projects/ev-family-modules.png" | relative_url }}" alt="Four vehicles of a family, from a city car to a van, each equipped with a different number of identical motor and battery modules.">
-  <figcaption>A family of battery electric vehicles sharing motor (EM) and battery (BT) modules of one size: each vehicle carries a different number of modules. Adapted from Clemente et al., <em>Applied Energy</em> (2025).</figcaption>
+  <img src="{{ "/images/projects/footprint-thesis-overview.png" | relative_url }}" alt="Overview of the PhD thesis: electric powertrain family design and environmental assessment, joined by modeling and optimization.">
+  <figcaption>Structure of the PhD thesis: electric powertrain family design and environmental assessment, connected by modeling and optimization. From Clemente, PhD thesis (2025).</figcaption>
 </figure>
 
-My PhD thesis addressed the concurrent design of the powertrains of a family of electric vehicles. I developed convex models of electric powertrain components, embedded in second-order cone and semidefinite programming formulations, to solve vehicle family design problems to global optimality. The design objectives include total cost of ownership and life-cycle emissions. The thesis is available from the [TU/e research portal](https://research.tue.nl/en/publications/footprint-aware-electric-vehicle-family-design).
+My PhD thesis addressed the concurrent design of the powertrains of a family of electric vehicles. I developed convex models of electric powertrain components, embedded in second-order cone and semidefinite programming formulations, to solve vehicle family design problems to global optimality. The design objectives include total cost of ownership and life-cycle emissions; to quantify the latter, I studied the greenhouse gas emissions of battery production and of vehicle-integrated photovoltaic systems. The thesis is available from the [TU/e research portal](https://research.tue.nl/en/publications/footprint-aware-electric-vehicle-family-design).
 
 <p class="pub-list__label">Related publications</p>
 
 {% include pub-list.html theme="family" %}
-
-### Life-cycle assessment
-
-To account for environmental objectives in the design, I studied the greenhouse gas emissions of battery production and of vehicle-integrated photovoltaic systems.
-
 {% include pub-list.html theme="lca" %}
 
 ## On-board photovoltaic hydrogen production
@@ -60,27 +59,33 @@ I defined this project on on-board photovoltaic hydrogen production in a fuel ce
 
 {% include pub-list.html theme="hydrogen" %}
 
-## Electric heavy-duty vehicles with DAF Trucks
+## Hybrid trucks with DAF Trucks
 
-<p class="project-meta">2024 · Eindhoven University of Technology and DAF Trucks</p>
+<p class="project-meta">2024 · Eindhoven University of Technology and DAF Trucks · EngD project</p>
 
-<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: DAF Trucks project</figcaption></figure>
+<figure class="project-figure">
+  <img src="{{ "/images/projects/daf-tco-heatmaps.png" | relative_url }}" alt="Two heat maps of the total cost of ownership of a hybrid truck as a function of motor size and battery size.">
+  <figcaption>Total cost of ownership in euros of a hybrid truck for combinations of motor power and battery capacity, with the break-even time in years in parentheses, for two charge strategies over a working week. From the final presentation of the project.</figcaption>
+</figure>
 
-I guided three EngD students in an industrial project with DAF Trucks on the economic and environmental feasibility of electric heavy-duty vehicles.
+Together with Faezeh Pak, I supervised three EngD trainees, D. Akyazi, Y. Phyo, and U. Utkarsh, in a project with DAF Trucks on the total cost of ownership of hybrid trucks. Starting from a Simulink model of a hybrid truck, the team developed a cost analysis tool and evaluated how battery capacity, motor power, charge-depleting and charge-sustaining strategies, charging during the trip, and zero-emission zones affect the total cost of ownership and the break-even time with respect to a diesel truck.
 
 ## ECCV control benchmark for sustainable transportation
 
 <p class="project-meta">2023 · IFAC ECCV Control Benchmark for Sustainable Transport, Diploma</p>
 
-<figure class="project-figure project-figure--placeholder"><figcaption>Picture to be added: ECCV control benchmark</figcaption></figure>
+<figure class="project-figure">
+  <img src="{{ "/images/projects/eccv-team-a-controller.png" | relative_url }}" alt="Block diagram of a bi-level controller with a long-horizon trajectory optimizer and a short-horizon trajectory tracker for a fuel cell truck.">
+  <figcaption>Bi-level control architecture of our solution. Adapted from Eriksson et al., <em>Control Engineering Practice</em> (2027).</figcaption>
+</figure>
 
-I contributed a solution to the ECCV control benchmark for sustainable transportation. The benchmark and six example solutions are presented in a joint paper in *Control Engineering Practice*.
+With P. Garg, J. van Kampen, F. Vehlhaber, and M. Vlaswinkel, I developed a solution to the ECCV control benchmark, which concerns the energy management of a fuel cell electric truck. Our bi-level controller optimizes speed, power split, and battery state of charge over the whole mission with a convex second-order cone program, while a short-horizon model predictive controller tracks this reference against disturbances. The solution received a diploma in the competition held at the 2023 IFAC World Congress and is one of the six example solutions presented in a joint paper in *Control Engineering Practice*.
 
 {% include pub-list.html theme="eccv" %}
 
 ## Cardiovascular system response to microgravity
 
-<p class="project-meta">2019–2020 · NASA Jet Propulsion Laboratory, JPL Visiting Student Research Program · MSc thesis, Politecnico di Torino</p>
+<p class="project-meta">2019 to 2020 · NASA Jet Propulsion Laboratory, JPL Visiting Student Research Program · MSc thesis, Politecnico di Torino</p>
 
 <figure class="project-figure">
   <img src="{{ "/images/talks/jpl-internship-2020.jpg" | relative_url }}" alt="Maurizio Clemente in front of the entrance sign of the NASA Jet Propulsion Laboratory.">
@@ -89,15 +94,30 @@ I contributed a solution to the ECCV control benchmark for sustainable transport
 
 As a JVSRP intern in the Robotics, Modeling and Simulation group (347D) at JPL, I designed a dynamical cardiovascular model with physiological feedback to study the effects of microgravity. This work formed the basis of my MSc thesis, *Cardiovascular System Modeling and Simulation in Microgravity Conditions*.
 
-## Student teams at Politecnico di Torino
+## Team S55
 
-<p class="project-meta">2017–2020 · Politecnico di Torino · Team S55 and CubeSat Team</p>
+<p class="project-meta">2017 to 2020 · Politecnico di Torino · Head of the experimental setup section (2018 to 2019)</p>
+
+<div class="photo-grid">
+  <figure>
+    <a href="{{ "/images/projects/s55-team.jpg" | relative_url }}"><img src="{{ "/images/projects/s55-team.jpg" | relative_url }}" alt="Members of Team S55 at an exhibition stand with models of the S.55 seaplane." loading="lazy"></a>
+    <figcaption>Team S55 at an exhibition stand.</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ "/images/projects/s55-hull-model.jpg" | relative_url }}"><img src="{{ "/images/projects/s55-hull-model.jpg" | relative_url }}" alt="Printed model of the twin hulls and wing of the S.55 seaplane." loading="lazy"></a>
+    <figcaption>Printed model of the S.55 hulls and wing.</figcaption>
+  </figure>
+</div>
+
+As head of the experimental setup section, I planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads.
+
+## CubeSat Team
+
+<p class="project-meta">2017 to 2019 · Politecnico di Torino</p>
 
 <figure class="project-figure">
   <img src="{{ "/images/projects/cubesat-team-polito.jpg" | relative_url }}" alt="Members of the CubeSat Team of Politecnico di Torino in white team shirts behind a table with CubeSat structures.">
   <figcaption>The CubeSat Team of Politecnico di Torino.</figcaption>
 </figure>
 
-**Team S55.** As head of the experimental setup section (2018–2019), I planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads.
-
-**CubeSat Team.** I worked on a solar simulator for the CubeSat Advanced Simulation Testbench (CAST), a facility that reproduces the solar vector in laboratory conditions.
+I worked on a solar simulator for the CubeSat Advanced Simulation Testbench (CAST), a facility that reproduces the solar vector in laboratory conditions.

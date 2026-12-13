@@ -41,7 +41,7 @@ Talks I gave in person on my conference papers, extended abstracts, and short pa
   {%- for p in in_year %}
     <tr>
       <td>{{ p.year }}</td>
-      <td>{{ p.venue }}{% if p.details and p.type == "abstract" %}<br><small>{{ p.details }}</small>{% endif %}</td>
+      <td>{{ p.venue }}{% if p.location %}<br><small>{{ p.location }}</small>{% elsif p.details and p.type == "abstract" %}<br><small>{{ p.details }}</small>{% endif %}</td>
       <td>{{ p.title }}</td>
     </tr>
   {%- endfor %}

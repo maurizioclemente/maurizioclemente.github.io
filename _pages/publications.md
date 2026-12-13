@@ -14,7 +14,7 @@ The list below is grouped by publication type and ordered from newest to oldest.
   <a href="#manuscripts">Manuscripts</a>
   <a href="#conference-papers">Conference papers ({{ n_c }})</a>
   <a href="#extended-abstracts-and-short-papers">Extended abstracts and short papers ({{ n_a }})</a>
-  <a href="#phd-thesis">PhD thesis</a>
+  <a href="#theses">Theses</a>
 </nav>
 
 ## Journal articles
@@ -43,6 +43,6 @@ Peer-reviewed contributions presented at conferences and workshops.
 
 {% include pub-list.html type="abstract" %}
 
-## PhD thesis
+## Theses
 
 {% include pub-list.html type="thesis" %}
