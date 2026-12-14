@@ -7,7 +7,6 @@ author_profile: true
 <nav class="page-toc" aria-label="Projects">
   <a href="#solid-state-battery-optimization">Solid-state battery optimization</a>
   <a href="#footprint-aware-electric-vehicle-family-design">Footprint-aware EV family design</a>
-  <a href="#neon-research-programme">NEON research programme</a>
   <a href="#on-board-photovoltaic-hydrogen-production">Photovoltaic hydrogen production</a>
   <a href="#hybrid-trucks-with-daf-trucks">Hybrid trucks with DAF Trucks</a>
   <a href="#eccv-control-benchmark-for-sustainable-transportation">ECCV control benchmark</a>
@@ -33,7 +32,7 @@ I developed a multi-physics simulation framework that couples electrochemical an
 
 ## Footprint-aware electric vehicle family design
 
-<p class="project-meta">2021 to 2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar</p>
+<p class="project-meta">2021 to 2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar · Work package 4 of the <a href="https://neonresearch.nl/">NEON</a> programme</p>
 
 <figure class="project-figure">
   <img src="{{ "/images/projects/footprint-thesis-overview.png" | relative_url }}" alt="Overview of the PhD thesis: electric powertrain family design and environmental assessment, joined by modeling and optimization.">
@@ -46,12 +45,6 @@ My PhD thesis addressed the concurrent design of the powertrains of a family of 
 
 {% include pub-list.html theme="family" %}
 {% include pub-list.html theme="lca" %}
-
-## NEON research programme
-
-<p class="project-meta">2021 to 2025 · New Energy and mobility Outlook for the Netherlands · NWO Crossover programme led by Eindhoven University of Technology</p>
-
-My PhD was part of [NEON](https://neonresearch.nl/), a multidisciplinary programme that aims to accelerate the Dutch transition to sustainable energy and mobility. NEON brings together 32 PhD researchers and 36 partners from academia, industry, and government, organized in four research lines: energy technology, transport and mobility, society, and an integral model that connects them. NWO funded the programme with about 8.5 million euros through its Crossover call. I worked in the work package on electric cars and trucks, led by Prof. Theo Hofman, which develops methods to design and optimize electric powertrains, from light vehicles to buses and trucks. My contribution was the vehicle family design and emission assessment methods described above, which I also presented to industry and the public at NEON events ([Gallery]({{ "/gallery/" | relative_url }})).
 
 ## On-board photovoltaic hydrogen production
 
