@@ -135,7 +135,21 @@ html[data-theme="dark"] .author__metrics strong { color: var(--global-link-color
   padding-left: 2.2em;
   font-size: $type-size-6 * 1.25;
 
-  &:not(.pub-list--numbered) { list-style: none; padding-left: 0; }
+  list-style: none;
+  padding-left: 0;
+}
+
+.pub-list--numbered .pub {
+  position: relative;
+  padding-left: 2.6em;
+}
+
+.pub__num {
+  position: absolute;
+  left: 0;
+  color: var(--global-text-color-light);
+  font-size: 0.9em;
+  font-weight: 600;
 }
 
 .pub {
