@@ -31,7 +31,7 @@ education:
     org: "Eindhoven University of Technology, Control Systems Technology (CST)"
     location: "Eindhoven, The Netherlands"
     thesis: "Footprint-aware Electric Vehicle Family Design"
-    note: "Promotor: Prof. Theo Hofman. Co-promotor: Prof. Mauro Salazar. Defended on 16 April 2025."
+    note: "Promotor: Prof. Theo Hofman. Co-promotor: Prof. Mauro Salazar. Defended on 16 April 2025. Work package 4 of the <a href=\"https://neonresearch.nl/\">NEON</a> program."
     text: "Developed convex models of electric powertrain components to solve vehicle family design problems to global optimality, including total cost of ownership and life-cycle emissions."
   - dates: "Oct 2017 – Jul 2020"
     degree: "MSc in Aerospace Engineering"

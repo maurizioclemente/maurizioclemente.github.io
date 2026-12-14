@@ -32,7 +32,7 @@ I developed a multi-physics simulation framework that couples electrochemical an
 
 ## Footprint-aware electric vehicle family design
 
-<p class="project-meta">2021 to 2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar · Work package 4 of the <a href="https://neonresearch.nl/">NEON</a> programme</p>
+<p class="project-meta">2021 to 2025 · PhD project, Control Systems Technology, Eindhoven University of Technology · Promotor: Prof. Theo Hofman · Co-promotor: Prof. Mauro Salazar · Work package 4 of the <a href="https://neonresearch.nl/">NEON</a> program</p>
 
 <figure class="project-figure">
   <img src="{{ "/images/projects/footprint-thesis-overview.png" | relative_url }}" alt="Overview of the PhD thesis: electric powertrain family design and environmental assessment, joined by modeling and optimization.">
