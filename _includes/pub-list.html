@@ -9,12 +9,18 @@ Usage: include pub-list.html type="journal"   |   theme="battery"   |   selected
 {%- elsif include.selected -%}
   {%- assign pubs = site.data.publications | where: "selected", true -%}
 {%- endif -%}
-{%- assign numbered = false -%}
-{%- if include.type == "journal" or include.type == "conference" or include.type == "abstract" -%}
-  {%- assign numbered = true -%}
-{%- endif -%}
-<ol class="pub-list{% if numbered %} pub-list--numbered{% endif %}{% if include.layout == "figure" %} pub-list--figure{% endif %}"{% if numbered %} reversed{% endif %}>
+{%- assign prefix = "" -%}
+{%- case include.type -%}
+  {%- when "journal" -%}{%- assign prefix = "J" -%}
+  {%- when "conference" -%}{%- assign prefix = "C" -%}
+  {%- when "abstract" -%}{%- assign prefix = "A" -%}
+  {%- when "thesis" -%}{%- assign prefix = "T" -%}
+  {%- when "submitted" or "preparation" -%}{%- assign prefix = "M" -%}
+{%- endcase -%}
+{%- assign start = include.start | default: 1 | minus: 1 -%}
+<ol class="pub-list{% if prefix != "" %} pub-list--numbered{% endif %}{% if include.layout == "figure" %} pub-list--figure{% endif %}">
 {%- for p in pubs %}
-  {% if include.layout == "figure" %}{% include pub-entry.html pub=p figure=true %}{% else %}{% include pub-entry.html pub=p %}{% endif %}
+  {%- if prefix != "" %}{% assign n = forloop.index | plus: start %}{% assign label = prefix | append: n %}{% else %}{% assign label = nil %}{% endif %}
+  {% if include.layout == "figure" %}{% include pub-entry.html pub=p figure=true %}{% else %}{% include pub-entry.html pub=p label=label %}{% endif %}
 {%- endfor %}
 </ol>

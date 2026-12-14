@@ -7,6 +7,7 @@ author_profile: true
 {% assign n_j = site.data.publications | where: "type", "journal" | size %}
 {% assign n_c = site.data.publications | where: "type", "conference" | size %}
 {% assign n_a = site.data.publications | where: "type", "abstract" | size %}
+{% assign n_s = site.data.publications | where: "type", "submitted" | size %}
 <p class="project-meta"><a href="{{ site.author.googlescholar }}">Google Scholar</a> · <a href="{{ site.author.orcid }}">ORCID</a></p>
 
 <nav class="page-toc" aria-label="Sections">
@@ -29,7 +30,8 @@ author_profile: true
 
 ### In preparation
 
-{% include pub-list.html type="preparation" %}
+{% assign m_start = n_s | plus: 1 %}
+{% include pub-list.html type="preparation" start=m_start %}
 
 ## Conference papers
 

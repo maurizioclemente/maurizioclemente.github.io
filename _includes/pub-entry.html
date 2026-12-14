@@ -5,6 +5,7 @@
   <div class="pub__thumb"><img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy"></div>
   <div class="pub__body">
   {%- endif %}
+  {%- if include.label %}<span class="pub__num">{{ include.label }}</span>{% endif %}
   <span class="pub__authors">{{ p.authors | replace: "M. Clemente", "<strong>M. Clemente</strong>" }}.</span>
   <span class="pub__title">{{ p.title }}.</span>
   {%- if p.type == "submitted" %}
