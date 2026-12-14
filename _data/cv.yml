@@ -39,7 +39,7 @@ education:
     location: "Turin, Italy"
     thesis: "Cardiovascular System Modeling and Simulation in Microgravity Conditions"
   - dates: "Apr 2017 – Jul 2020"
-    degree: "Student Team S55, Head of the Experimental Setup Section (2018–2019)"
+    degree: "Team S55, Head of the Sensor Section (2018–2019)"
     org: "Politecnico di Torino"
     location: "Turin, Italy"
     text: "Planned a water impact test on the hull of a replica of the Savoia Marchetti S.55 seaplane to measure the distribution of pressure loads."
@@ -84,9 +84,9 @@ service:
   committees:
     - "ASME Energy Systems Technical Committee (since May 2026)"
   journals:
-    - "IEEE Transactions on Vehicular Technology (TVT)"
-    - "IEEE Transactions on Transportation Electrification (TTE)"
-    - "IEEE Control Systems Letters (L-CSS)"
+    - "Transactions on Vehicular Technology (TVT)"
+    - "Transactions on Transportation Electrification (TTE)"
+    - "Control Systems Letters (L-CSS)"
     - "Energy Systems (ES)"
     - "Scientific Reports (SR)"
     - "Discover Sustainability (DS)"
