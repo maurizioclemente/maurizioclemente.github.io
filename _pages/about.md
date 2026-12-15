@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a computational engineer and researcher working on the modeling and optimization of engineering systems. My research links physics-based component models to system-level optimal design, with performance, cost, and environmental impact as objectives. To keep coupled design problems computationally tractable, I combine convex reformulations, surrogate models, and dedicated optimization algorithms.
+I am a computational engineer and researcher working on the modeling and optimization of engineering systems. My research links physics-based component models to system-level optimal design to improve performance, reduce cost, and limit environmental impact. To keep coupled design problems computationally tractable, I combine convex reformulations, surrogate models, and dedicated optimization algorithms.
 
 I studied aerospace engineering at [Politecnico di Torino](https://www.polito.it/en), where I joined student teams working both on the reconstruction of the historic Savoia Marchetti S.55 seaplane and on CubeSat design. At the end of my Bachelor's, as an intern at [SITAEL S.p.A.](https://www.sitael.com/), I worked on the preliminary design of a minisatellite and supported the vibration testing of ESA's ESEO satellite. During my last year of Master, I was a research intern at the [NASA Jet Propulsion Laboratory](https://www.jpl.nasa.gov/), where I modeled the human cardiovascular system in microgravity.
 
