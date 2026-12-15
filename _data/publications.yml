@@ -66,6 +66,7 @@
   venue: "6th Modeling, Estimation and Control Conference (MECC 2026)"
   details: "Phoenix, AZ, USA"
   year: 2026
+  arxiv: "2612.19339"
   theme: battery
 
 - type: conference
