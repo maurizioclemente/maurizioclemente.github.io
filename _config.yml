@@ -85,7 +85,7 @@ author:
 # Citation metrics shown in the sidebar. Copy the numbers from Google Scholar
 # and update the date. Leave citations empty to hide the block.
 scholar_metrics:
-  citations              : 128
+  citations              : 130
   h_index                : 5
   i10_index              : 3
   updated                : "December 2026"
